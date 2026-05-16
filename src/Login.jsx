@@ -1,8 +1,8 @@
 // src/Login.jsx
 import { useState } from "react";
 
-const VALID_USER = "DAVID";
-const VALID_PASS = "24111982";
+const VALID_USER = "AVI";
+const VALID_PASS = "ben ami";
 const STORAGE_KEY = "sv_auth";
 
 export function isAuthenticated() {

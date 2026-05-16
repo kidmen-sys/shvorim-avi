@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDsREioXO3GXIPy4mRAj0coWbW5WR8pF5U",
-  authDomain: "shvorim.firebaseapp.com",
-  projectId: "shvorim",
-  storageBucket: "shvorim.firebasestorage.app",
-  messagingSenderId: "549147972349",
-  appId: "1:549147972349:web:79ddee1d2ed7efe83b6494"
+  apiKey: "AIzaSyC4hbjRQ8M3Kox8sRcsD1AmAlau09ExtaA",
+  authDomain: "shvorim-avi.firebaseapp.com",
+  projectId: "shvorim-avi",
+  storageBucket: "shvorim-avi.firebasestorage.app",
+  messagingSenderId: "100101796866",
+  appId: "1:100101796866:web:a475d5ac0977ed53011ef4"
 };
 
 const app = initializeApp(firebaseConfig);
